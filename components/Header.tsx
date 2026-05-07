@@ -44,7 +44,7 @@ export default function Header() {
             >
                 <Link
                     href="/"
-                    className="focus:outline-none relative block w-32 md:w-44 sm:w-70 lg:w-[21.8rem] h-15 md:h-20 flex items-center"
+                    className="focus:outline-none relative block w-28 sm:w-36 md:w-44 lg:w-[21.8rem] h-12 sm:h-14 md:h-20 flex items-center"
                 >
                     <Image
                         src="/SCALSET-1.ico"
